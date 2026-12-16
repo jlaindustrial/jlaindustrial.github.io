@@ -1,0 +1,2800 @@
+[
+ {
+  "id": "cabine-mt-termografia",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/cabine-mt-termografia-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/cabine-mt-termografia-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/cabine-mt-termografia-1280.webp"
+   ]
+  ],
+  "width": 1752,
+  "height": 2336,
+  "sha256": "3082a2f055c3edcda615d3362ee1d57b670bfa67ba163aa73f4854ba5eccdef5",
+  "caption_pt": "A mesma cena em termografia: 33,5 °C no ponto central",
+  "caption_en": "The same scene in thermography: 33.5 °C at the center point",
+  "caption_es": "La misma escena en termografía: 33,5 °C en el punto central",
+  "technical_tags": [
+   "Termografia"
+  ],
+  "tags_en": [
+   "Thermography"
+  ],
+  "tags_es": [
+   "Termografía"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": "termografia",
+  "src_index": 57,
+  "isFeatured": true,
+  "featuredRank": 1,
+  "title_pt": "Termografia de cabine",
+  "title_en": "Room thermography",
+  "title_es": "Termografía de cabina",
+  "fit": "contain",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "ensaio-isolacao-megometro",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/ensaio-isolacao-megometro-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/ensaio-isolacao-megometro-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/ensaio-isolacao-megometro-1280.webp"
+   ]
+  ],
+  "width": 1530,
+  "height": 2720,
+  "sha256": "a9ab9e9c77840ce697fe43dcb15ea77a0b6b1e5dcda8459b28b8aafdcaaaa5ac",
+  "caption_pt": "Ensaio de resistência de isolamento com megômetro",
+  "caption_en": "Insulation resistance test with a megohmmeter",
+  "caption_es": "Ensayo de resistencia de aislamiento con megóhmetro",
+  "technical_tags": [
+   "Megômetro"
+  ],
+  "tags_en": [
+   "Megohmmeter"
+  ],
+  "tags_es": [
+   "Megóhmetro"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 78,
+  "isFeatured": true,
+  "featuredRank": 3,
+  "title_pt": "Ensaio de isolação",
+  "title_en": "Insulation test",
+  "title_es": "Ensayo de aislamiento",
+  "fit": "cover",
+  "focal": "50% 60%"
+ },
+ {
+  "id": "trabalho-altura-poste-mt",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/trabalho-altura-poste-mt-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/trabalho-altura-poste-mt-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/trabalho-altura-poste-mt-1280.webp"
+   ]
+  ],
+  "width": 1344,
+  "height": 2986,
+  "sha256": "7ca8268a5f68178c4376faba63b5723e8675a19cbc487ef8965c494ca269af7c",
+  "caption_pt": "Trabalho em altura em poste de média tensão, com cinto paraquedista e talabarte",
+  "caption_en": "Work at height on a medium-voltage pole, with full-body harness and lanyard",
+  "caption_es": "Trabajo en altura en poste de media tensión, con arnés de cuerpo entero y cabo de vida",
+  "technical_tags": [
+   "NR-35",
+   "NR-10"
+  ],
+  "tags_en": [
+   "NR-35",
+   "NR-10"
+  ],
+  "tags_es": [
+   "NR-35",
+   "NR-10"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 0,
+  "isFeatured": true,
+  "featuredRank": 5,
+  "title_pt": "Trabalho em altura NR-35",
+  "title_en": "Work at height NR-35",
+  "title_es": "Trabajo en altura NR-35",
+  "fit": "cover",
+  "focal": "50% 30%"
+ },
+ {
+  "id": "cabine-mt-visao-geral",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/cabine-mt-visao-geral-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/cabine-mt-visao-geral-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/cabine-mt-visao-geral-1280.webp"
+   ],
+   [
+    1920,
+    "assets/portfolio/subestacoes-mt/cabine-mt-visao-geral-1920.webp"
+   ]
+  ],
+  "width": 2720,
+  "height": 1530,
+  "sha256": "706705a5f7d0e58afe1304765935239896090b40312d2e97d640eef37c521142",
+  "caption_pt": "Visão geral da cabine de média tensão",
+  "caption_en": "Overview of the medium-voltage room",
+  "caption_es": "Vista general de la cabina de media tensión",
+  "technical_tags": [
+   "Média tensão"
+  ],
+  "tags_en": [
+   "Medium voltage"
+  ],
+  "tags_es": [
+   "Media tensión"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 73,
+  "isFeatured": true,
+  "featuredRank": 7,
+  "title_pt": "Cabine de média tensão",
+  "title_en": "Medium-voltage room",
+  "title_es": "Cabina de media tensión",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "placa-seccionadora",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/placa-seccionadora-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/placa-seccionadora-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/placa-seccionadora-1280.webp"
+   ],
+   [
+    1920,
+    "assets/portfolio/subestacoes-mt/placa-seccionadora-1920.webp"
+   ]
+  ],
+  "width": 2016,
+  "height": 2048,
+  "sha256": "77ef9ff3b0707aeb21f62efa3f659c5ae1aae72ba074e5c19d943a116d94f8e5",
+  "caption_pt": "Placa de identificação da chave seccionadora",
+  "caption_en": "Disconnect switch nameplate",
+  "caption_es": "Placa de identificación del seccionador",
+  "technical_tags": [
+   "Seccionadora"
+  ],
+  "tags_en": [
+   "Disconnect switch"
+  ],
+  "tags_es": [
+   "Seccionador"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 63,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Placa da seccionadora",
+  "title_en": "Switch nameplate",
+  "title_es": "Placa del seccionador",
+  "fit": "contain",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "terrometro-digital",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/terrometro-digital-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/terrometro-digital-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/terrometro-digital-1280.webp"
+   ]
+  ],
+  "width": 1504,
+  "height": 2675,
+  "sha256": "e43722811202cb3f67c5dcda4d659915da44a492de210907e0a059dc508e4151",
+  "caption_pt": "Terrômetro digital para medição da resistência de aterramento",
+  "caption_en": "Digital earth tester for grounding resistance measurement",
+  "caption_es": "Telurómetro digital para medir la resistencia de puesta a tierra",
+  "technical_tags": [
+   "Aterramento"
+  ],
+  "tags_en": [
+   "Grounding"
+  ],
+  "tags_es": [
+   "Puesta a tierra"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 89,
+  "isFeatured": true,
+  "featuredRank": 9,
+  "title_pt": "Medição de aterramento",
+  "title_en": "Grounding measurement",
+  "title_es": "Medición de puesta a tierra",
+  "fit": "contain",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "manutencao-transformador",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/manutencao-transformador-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/manutencao-transformador-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/manutencao-transformador-1280.webp"
+   ],
+   [
+    1920,
+    "assets/portfolio/subestacoes-mt/manutencao-transformador-1920.webp"
+   ]
+  ],
+  "width": 2986,
+  "height": 1344,
+  "sha256": "bf6e80edf1ed375aebdae480566192d3f7e68e46f338529a428b4e832ba3fd55",
+  "caption_pt": "Especialista da JLA na manutenção preventiva do transformador",
+  "caption_en": "JLA specialist performing preventive maintenance on the transformer",
+  "caption_es": "Especialista de JLA en el mantenimiento preventivo del transformador",
+  "technical_tags": [
+   "Transformador",
+   "NR-35"
+  ],
+  "tags_en": [
+   "Transformer",
+   "NR-35"
+  ],
+  "tags_es": [
+   "Transformador",
+   "NR-35"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 96,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Manutenção de transformador",
+  "title_en": "Transformer maintenance",
+  "title_es": "Mantenimiento de transformador",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "buchas-porcelana-mt",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/buchas-porcelana-mt-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/buchas-porcelana-mt-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/buchas-porcelana-mt-1280.webp"
+   ]
+  ],
+  "width": 1504,
+  "height": 2675,
+  "sha256": "6b87ee23e929dbe6d2fd609bdae63420dd0e180583b67b548598caf57684b7df",
+  "caption_pt": "Buchas de porcelana de média tensão limpas e desconectadas para a manutenção",
+  "caption_en": "Porcelain medium-voltage bushings cleaned and disconnected for maintenance",
+  "caption_es": "Bornes de porcelana de media tensión limpios y desconectados para el mantenimiento",
+  "technical_tags": [
+   "Transformador"
+  ],
+  "tags_en": [
+   "Transformer"
+  ],
+  "tags_es": [
+   "Transformador"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 97,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Buchas de porcelana MT",
+  "title_en": "MV porcelain bushings",
+  "title_es": "Bornes de porcelana MT",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "buchas-mt-identificadas",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/buchas-mt-identificadas-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/buchas-mt-identificadas-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/buchas-mt-identificadas-1280.webp"
+   ]
+  ],
+  "width": 1530,
+  "height": 2720,
+  "sha256": "854ccfd3cf3f918b1972cf121dbd49f94e27c1a82c87e7177be2b8309aa0cdc7",
+  "caption_pt": "Buchas de média tensão do transformador, com conexões identificadas por cor",
+  "caption_en": "Transformer medium-voltage bushings, with color-coded connections",
+  "caption_es": "Bornes de media tensión del transformador, con conexiones identificadas por color",
+  "technical_tags": [
+   "Transformador"
+  ],
+  "tags_en": [
+   "Transformer"
+  ],
+  "tags_es": [
+   "Transformador"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 30,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Buchas identificadas por fase",
+  "title_en": "Phase-coded bushings",
+  "title_es": "Bornes identificados por fase",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "ensaio-megometro-cabine",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/ensaio-megometro-cabine-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/ensaio-megometro-cabine-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/ensaio-megometro-cabine-1280.webp"
+   ]
+  ],
+  "width": 1530,
+  "height": 2720,
+  "sha256": "3401310e84f215bdc675d0730b79ce09f83aebbea2f5ebc5659ffd3746511021",
+  "caption_pt": "Ensaio de isolamento com megômetro dentro da cabine",
+  "caption_en": "Insulation test with a megohmmeter inside the room",
+  "caption_es": "Ensayo de aislamiento con megóhmetro dentro de la cabina",
+  "technical_tags": [
+   "Megômetro",
+   "NR-10"
+  ],
+  "tags_en": [
+   "Megohmmeter",
+   "NR-10"
+  ],
+  "tags_es": [
+   "Megóhmetro",
+   "NR-10"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 70,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Megômetro na cabine",
+  "title_en": "Megohmmeter in the room",
+  "title_es": "Megóhmetro en la cabina",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "manobra-seccionadora",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/manobra-seccionadora-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/manobra-seccionadora-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/manobra-seccionadora-1280.webp"
+   ]
+  ],
+  "width": 1530,
+  "height": 2720,
+  "sha256": "03a9b6dc037bb1492a372794e1d8768616eb07a860e09523a004d12294485052",
+  "caption_pt": "Manobra de seccionadora com luvas de proteção",
+  "caption_en": "Disconnect switch operation with protective gloves",
+  "caption_es": "Maniobra de seccionador con guantes de protección",
+  "technical_tags": [
+   "NR-10"
+  ],
+  "tags_en": [
+   "NR-10"
+  ],
+  "tags_es": [
+   "NR-10"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 71,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Manobra de seccionadora",
+  "title_en": "Switch operation",
+  "title_es": "Maniobra de seccionador",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "inspecao-cubiculos-mt",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/inspecao-cubiculos-mt-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/inspecao-cubiculos-mt-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/inspecao-cubiculos-mt-1280.webp"
+   ]
+  ],
+  "width": 1504,
+  "height": 2675,
+  "sha256": "ed8fa45e20ba6b944a95e0cba934973fd5112e5dda01050a567917dcb8658f31",
+  "caption_pt": "Inspeção de cubículos de média tensão, com EPI completo e sinalização de risco",
+  "caption_en": "Inspection of medium-voltage cubicles, in full PPE, with hazard signage",
+  "caption_es": "Inspección de celdas de media tensión, con EPP completo y señalización de riesgo",
+  "technical_tags": [
+   "NR-10"
+  ],
+  "tags_en": [
+   "NR-10"
+  ],
+  "tags_es": [
+   "NR-10"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 26,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Inspeção de cubículos",
+  "title_en": "Cubicle inspection",
+  "title_es": "Inspección de celdas",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "termografia-transformador-48c",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/termografia-transformador-48c-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/termografia-transformador-48c-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/termografia-transformador-48c-1280.webp"
+   ]
+  ],
+  "width": 1752,
+  "height": 2336,
+  "sha256": "ad14f7c902eaf76780ffd81fcf7a6db860025774c5be43c1d1928a68337566de",
+  "caption_pt": "Termografia do transformador: máxima de 48,9 °C registrada",
+  "caption_en": "Transformer thermography: maximum of 48.9 °C recorded",
+  "caption_es": "Termografía del transformador: máxima de 48,9 °C registrada",
+  "technical_tags": [
+   "Termografia"
+  ],
+  "tags_en": [
+   "Thermography"
+  ],
+  "tags_es": [
+   "Termografía"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 28,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Termografia do transformador",
+  "title_en": "Transformer thermography",
+  "title_es": "Termografía del transformador",
+  "fit": "contain",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "cabine-mt-visivel",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/cabine-mt-visivel-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/cabine-mt-visivel-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/cabine-mt-visivel-1280.webp"
+   ]
+  ],
+  "width": 1752,
+  "height": 2336,
+  "sha256": "9eed0d16b6537e5c3cac5dcc1cdd553bfd39b198995221590e154001810dbba1",
+  "caption_pt": "Cabine de média tensão em imagem visível (28/09/2026, 13:17)",
+  "caption_en": "Medium-voltage room, visible image (09/28/2026, 1:17 pm)",
+  "caption_es": "Cabina de media tensión, imagen visible (28/09/2026, 13:17)",
+  "technical_tags": [
+   "Termografia"
+  ],
+  "tags_en": [
+   "Thermography"
+  ],
+  "tags_es": [
+   "Termografía"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": "termografia",
+  "src_index": 56,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Cabine em imagem visível",
+  "title_en": "Room, visible image",
+  "title_es": "Cabina, imagen visible",
+  "fit": "contain",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "transformador-visivel-42c",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/transformador-visivel-42c-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/transformador-visivel-42c-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/transformador-visivel-42c-1280.webp"
+   ]
+  ],
+  "width": 1752,
+  "height": 2336,
+  "sha256": "94da427bfae0ae2c147e38badc9c22369e9247478a22029df9187ff5670bc023",
+  "caption_pt": "Transformador em imagem visível, com 42,0 °C registrados no ponto central",
+  "caption_en": "Transformer in visible image, with 42.0 °C recorded at the center point",
+  "caption_es": "Transformador en imagen visible, con 42,0 °C registrados en el punto central",
+  "technical_tags": [
+   "Termografia",
+   "Transformador"
+  ],
+  "tags_en": [
+   "Thermography",
+   "Transformer"
+  ],
+  "tags_es": [
+   "Termografía",
+   "Transformador"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 62,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Transformador a 42,0 °C",
+  "title_en": "Transformer at 42.0 °C",
+  "title_es": "Transformador a 42,0 °C",
+  "fit": "contain",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "termografia-buchas-45c",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/termografia-buchas-45c-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/termografia-buchas-45c-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/termografia-buchas-45c-1280.webp"
+   ]
+  ],
+  "width": 1752,
+  "height": 2336,
+  "sha256": "a9670730a006e3ec22e89ac61a8a737ca278f0ba89e50a9f436919f907b0ef62",
+  "caption_pt": "Termografia das buchas do transformador: máxima de 45,1 °C",
+  "caption_en": "Thermography of the transformer bushings: maximum of 45.1 °C",
+  "caption_es": "Termografía de los bornes del transformador: máxima de 45,1 °C",
+  "technical_tags": [
+   "Termografia"
+  ],
+  "tags_en": [
+   "Thermography"
+  ],
+  "tags_es": [
+   "Termografía"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 29,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Termografia das buchas",
+  "title_en": "Bushing thermography",
+  "title_es": "Termografía de bornes",
+  "fit": "contain",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "termografia-painel-32c",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/termografia-painel-32c-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/termografia-painel-32c-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/termografia-painel-32c-1280.webp"
+   ]
+  ],
+  "width": 1752,
+  "height": 2336,
+  "sha256": "e739301d795d7b8099e7acb692accdf42bc0ed25be6cb607235b63897e4521d4",
+  "caption_pt": "Termografia de painel: 32,4 °C no ponto central",
+  "caption_en": "Panel thermography: 32.4 °C at the center point",
+  "caption_es": "Termografía de tablero: 32,4 °C en el punto central",
+  "technical_tags": [
+   "Termografia"
+  ],
+  "tags_en": [
+   "Thermography"
+  ],
+  "tags_es": [
+   "Termografía"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 59,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Termografia de painel",
+  "title_en": "Panel thermography",
+  "title_es": "Termografía de tablero",
+  "fit": "contain",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "seccionadora-tripolar",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/seccionadora-tripolar-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/seccionadora-tripolar-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/seccionadora-tripolar-1280.webp"
+   ]
+  ],
+  "width": 1530,
+  "height": 2720,
+  "sha256": "c1bf42709ec07087db7abecdceee4322108ee231ae1cabfdf5f906a8ec227455",
+  "caption_pt": "Chave seccionadora tripolar com acionamento mecânico",
+  "caption_en": "Three-pole disconnect switch with mechanical operator",
+  "caption_es": "Seccionador tripolar con accionamiento mecánico",
+  "technical_tags": [
+   "Seccionadora"
+  ],
+  "tags_en": [
+   "Disconnect switch"
+  ],
+  "tags_es": [
+   "Seccionador"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 32,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Seccionadora tripolar",
+  "title_en": "Three-pole switch",
+  "title_es": "Seccionador tripolar",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "drone-transformador-poste",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/drone-transformador-poste-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/drone-transformador-poste-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/drone-transformador-poste-1280.webp"
+   ],
+   [
+    1920,
+    "assets/portfolio/subestacoes-mt/drone-transformador-poste-1920.webp"
+   ]
+  ],
+  "width": 2720,
+  "height": 1530,
+  "sha256": "8c57338fe8aceda6ffd7f1219491838378b3849f74ad29f69b0806fa62a1a6a4",
+  "caption_pt": "Vista aérea, por drone, de transformador em poste e rede de média tensão",
+  "caption_en": "Drone view of a pole-mounted transformer and the medium-voltage line",
+  "caption_es": "Vista aérea con dron de un transformador en poste y la red de media tensión",
+  "technical_tags": [
+   "Drone"
+  ],
+  "tags_en": [
+   "Drone"
+  ],
+  "tags_es": [
+   "Dron"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 40,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Inspeção por drone",
+  "title_en": "Drone inspection",
+  "title_es": "Inspección con dron",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "seccionadora-isoladores",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/seccionadora-isoladores-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/seccionadora-isoladores-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/seccionadora-isoladores-1280.webp"
+   ],
+   [
+    1920,
+    "assets/portfolio/subestacoes-mt/seccionadora-isoladores-1920.webp"
+   ]
+  ],
+  "width": 2720,
+  "height": 1530,
+  "sha256": "bbc0a2d2f70b928d4519a1f064e9a371dc62593b4495e2359a88e27efc7a436c",
+  "caption_pt": "Seccionadora com isoladores e cabos de média tensão identificados por fase",
+  "caption_en": "Disconnect switch with insulators and phase-identified medium-voltage cables",
+  "caption_es": "Seccionador con aisladores y cables de media tensión identificados por fase",
+  "technical_tags": [
+   "Média tensão"
+  ],
+  "tags_en": [
+   "Medium voltage"
+  ],
+  "tags_es": [
+   "Media tensión"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 58,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Seccionadora e isoladores",
+  "title_en": "Switch and insulators",
+  "title_es": "Seccionador y aisladores",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "rede-distribuicao-urbana",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/rede-distribuicao-urbana-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/rede-distribuicao-urbana-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/rede-distribuicao-urbana-1280.webp"
+   ]
+  ],
+  "width": 1530,
+  "height": 2720,
+  "sha256": "4c8f72181fe6e0e952008359abc4b3f3def02f18af39a55d3e0accdb7ded7bbf",
+  "caption_pt": "Equipe mobilizada em rede de distribuição urbana",
+  "caption_en": "Crew deployed on an urban distribution line",
+  "caption_es": "Equipo movilizado en red de distribución urbana",
+  "technical_tags": [
+   "Média tensão"
+  ],
+  "tags_en": [
+   "Medium voltage"
+  ],
+  "tags_es": [
+   "Media tensión"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 64,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Rede de distribuição",
+  "title_en": "Distribution line",
+  "title_es": "Red de distribución",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "cubiculo-mt-pararaios",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/cubiculo-mt-pararaios-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/cubiculo-mt-pararaios-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/cubiculo-mt-pararaios-1280.webp"
+   ]
+  ],
+  "width": 1504,
+  "height": 2675,
+  "sha256": "f140c7a5c9b469bf4105c2a5bbcfd9d0644d5c48ea90e9163c6c58258d582f99",
+  "caption_pt": "Cubículo de média tensão com seccionadora, para-raios e transformador",
+  "caption_en": "Medium-voltage cubicle with disconnect switch, surge arresters and transformer",
+  "caption_es": "Celda de media tensión con seccionador, pararrayos y transformador",
+  "technical_tags": [
+   "Média tensão"
+  ],
+  "tags_en": [
+   "Medium voltage"
+  ],
+  "tags_es": [
+   "Media tensión"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 66,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Cubículo com para-raios",
+  "title_en": "Cubicle with arresters",
+  "title_es": "Celda con pararrayos",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "seccionadoras-isoladores",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/seccionadoras-isoladores-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/seccionadoras-isoladores-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/seccionadoras-isoladores-1280.webp"
+   ],
+   [
+    1920,
+    "assets/portfolio/subestacoes-mt/seccionadoras-isoladores-1920.webp"
+   ]
+  ],
+  "width": 2720,
+  "height": 1530,
+  "sha256": "ae1400305012e4a12a135338d0ec844cb4ab070183a573156d064a3d152f1402",
+  "caption_pt": "Seccionadoras e isoladores de média tensão após a inspeção",
+  "caption_en": "Medium-voltage disconnect switches and insulators after inspection",
+  "caption_es": "Seccionadores y aisladores de media tensión tras la inspección",
+  "technical_tags": [
+   "Média tensão"
+  ],
+  "tags_en": [
+   "Medium voltage"
+  ],
+  "tags_es": [
+   "Media tensión"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 74,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Isoladores inspecionados",
+  "title_en": "Insulators inspected",
+  "title_es": "Aisladores inspeccionados",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "contatos-seccionadora",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/contatos-seccionadora-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/contatos-seccionadora-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/contatos-seccionadora-1280.webp"
+   ],
+   [
+    1920,
+    "assets/portfolio/subestacoes-mt/contatos-seccionadora-1920.webp"
+   ]
+  ],
+  "width": 2720,
+  "height": 1530,
+  "sha256": "0909510d0107c6f4b27bbe1f5aa7e3c5af7f0d899dc8684b9479ffdff93f96d2",
+  "caption_pt": "Contatos da chave seccionadora inspecionados",
+  "caption_en": "Disconnect switch contacts inspected",
+  "caption_es": "Contactos del seccionador inspeccionados",
+  "technical_tags": [
+   "Seccionadora"
+  ],
+  "tags_en": [
+   "Disconnect switch"
+  ],
+  "tags_es": [
+   "Seccionador"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 75,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Contatos da seccionadora",
+  "title_en": "Switch contacts",
+  "title_es": "Contactos del seccionador",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "buchas-h1-cabos",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/buchas-h1-cabos-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/buchas-h1-cabos-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/buchas-h1-cabos-1280.webp"
+   ]
+  ],
+  "width": 1530,
+  "height": 2720,
+  "sha256": "fcd4cbf7e59ae1b66765428f05502c95c94ac9bf906d718b0d018c9397351450",
+  "caption_pt": "Bucha de média tensão (H1) do transformador, com cabos conectados",
+  "caption_en": "Transformer medium-voltage bushing (H1), with cables connected",
+  "caption_es": "Borne de media tensión (H1) del transformador, con cables conectados",
+  "technical_tags": [
+   "Transformador"
+  ],
+  "tags_en": [
+   "Transformer"
+  ],
+  "tags_es": [
+   "Transformador"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 77,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Bucha H1 conectada",
+  "title_en": "H1 bushing connected",
+  "title_es": "Borne H1 conectado",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "aterramento-cabine",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/aterramento-cabine-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/aterramento-cabine-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/aterramento-cabine-1280.webp"
+   ]
+  ],
+  "width": 1504,
+  "height": 2675,
+  "sha256": "92c40a422c9e9ae072048f310c29ed94bfe0d02ef6b5d2697860b78d06478edd",
+  "caption_pt": "Cabo de aterramento e isolador na cabine de média tensão",
+  "caption_en": "Grounding cable and insulator in the medium-voltage room",
+  "caption_es": "Cable de puesta a tierra y aislador en la cabina de media tensión",
+  "technical_tags": [
+   "Aterramento"
+  ],
+  "tags_en": [
+   "Grounding"
+  ],
+  "tags_es": [
+   "Puesta a tierra"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 90,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Aterramento da cabine",
+  "title_en": "Room grounding",
+  "title_es": "Puesta a tierra de cabina",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "quadros-sinalizacao",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/quadros-sinalizacao-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/quadros-sinalizacao-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/quadros-sinalizacao-1280.webp"
+   ]
+  ],
+  "width": 1530,
+  "height": 2720,
+  "sha256": "d5d6f5fa3f8a7e401142166db418dcbe3d9f57ebc12c581ac6c6ccb829684c62",
+  "caption_pt": "Quadros elétricos com sinalização de perigo de alta tensão",
+  "caption_en": "Electrical enclosures with high-voltage danger signs",
+  "caption_es": "Tableros eléctricos con señalización de peligro de alta tensión",
+  "technical_tags": [
+   "NR-10"
+  ],
+  "tags_en": [
+   "NR-10"
+  ],
+  "tags_es": [
+   "NR-10"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 91,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Sinalização de alta tensão",
+  "title_en": "High-voltage signage",
+  "title_es": "Señalización de alta tensión",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "terminais-bt-transformador",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/terminais-bt-transformador-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/terminais-bt-transformador-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/terminais-bt-transformador-1280.webp"
+   ]
+  ],
+  "width": 1504,
+  "height": 2675,
+  "sha256": "cdbdbb47224b101a8907b86197d1be874dc81713e1169ffd3115f75e8ece5bea",
+  "caption_pt": "Terminais de baixa tensão do transformador",
+  "caption_en": "Transformer low-voltage terminals",
+  "caption_es": "Terminales de baja tensión del transformador",
+  "technical_tags": [
+   "Transformador"
+  ],
+  "tags_en": [
+   "Transformer"
+  ],
+  "tags_es": [
+   "Transformador"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 98,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Terminais de baixa tensão",
+  "title_en": "Low-voltage terminals",
+  "title_es": "Terminales de baja tensión",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "transformador-poste-talabarte",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/transformador-poste-talabarte-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/transformador-poste-talabarte-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/transformador-poste-talabarte-1280.webp"
+   ]
+  ],
+  "width": 1530,
+  "height": 2720,
+  "sha256": "2969b9f93346e2d37f63b26cea902eabf609d1e3c4135e3fcce7183122239229",
+  "caption_pt": "Técnico com cinto e talabarte no transformador em poste",
+  "caption_en": "Technician with harness and lanyard on a pole-mounted transformer",
+  "caption_es": "Técnico con arnés y cabo de vida en el transformador en poste",
+  "technical_tags": [
+   "NR-35",
+   "Transformador"
+  ],
+  "tags_en": [
+   "NR-35",
+   "Transformer"
+  ],
+  "tags_es": [
+   "NR-35",
+   "Transformador"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 99,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Transformador em poste",
+  "title_en": "Pole-mounted transformer",
+  "title_es": "Transformador en poste",
+  "fit": "cover",
+  "focal": "50% 30%"
+ },
+ {
+  "id": "saidas-bt-fases",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/saidas-bt-fases-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/saidas-bt-fases-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/saidas-bt-fases-1280.webp"
+   ]
+  ],
+  "width": 1504,
+  "height": 2675,
+  "sha256": "a2ef4b929338bb731bb722c1bd878c796990e16057e9368f0db2726e271810eb",
+  "caption_pt": "Saídas de baixa tensão organizadas e identificadas por fase",
+  "caption_en": "Low-voltage outputs organized and identified by phase",
+  "caption_es": "Salidas de baja tensión organizadas e identificadas por fase",
+  "technical_tags": [
+   "Transformador"
+  ],
+  "tags_en": [
+   "Transformer"
+  ],
+  "tags_es": [
+   "Transformador"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 102,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Saídas BT por fase",
+  "title_en": "LV outputs by phase",
+  "title_es": "Salidas BT por fase",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "terminacao-cabo-luva",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/terminacao-cabo-luva-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/terminacao-cabo-luva-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/terminacao-cabo-luva-1280.webp"
+   ]
+  ],
+  "width": 1504,
+  "height": 2675,
+  "sha256": "b2b7b096832c057db4f77166142802b7508d08982d9cb935e04632b965009754",
+  "caption_pt": "Ajuste de terminação de cabo com luva de proteção",
+  "caption_en": "Cable termination adjustment with a protective glove",
+  "caption_es": "Ajuste de terminación de cable con guante de protección",
+  "technical_tags": [
+   "Média tensão"
+  ],
+  "tags_en": [
+   "Medium voltage"
+  ],
+  "tags_es": [
+   "Media tensión"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 107,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Terminação de cabo",
+  "title_en": "Cable termination",
+  "title_es": "Terminación de cable",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "tampa-transformador-buchas",
+  "category": "subestacoes-mt",
+  "src": "assets/portfolio/subestacoes-mt/tampa-transformador-buchas-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/subestacoes-mt/tampa-transformador-buchas-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/subestacoes-mt/tampa-transformador-buchas-1280.webp"
+   ]
+  ],
+  "width": 1530,
+  "height": 2720,
+  "sha256": "a9eecdd7bd9353ad482d02a5dac8d428278c458939ee03538db0c9b595996378",
+  "caption_pt": "Tampa do transformador com as buchas de média tensão",
+  "caption_en": "Transformer cover with the medium-voltage bushings",
+  "caption_es": "Tapa del transformador con los bornes de media tensión",
+  "technical_tags": [
+   "Transformador"
+  ],
+  "tags_en": [
+   "Transformer"
+  ],
+  "tags_es": [
+   "Transformador"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 31,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Tampa do transformador",
+  "title_en": "Transformer cover",
+  "title_es": "Tapa del transformador",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "medicao-disjuntor-vaqueta",
+  "category": "paineis-e-medicoes",
+  "src": "assets/portfolio/paineis-e-medicoes/medicao-disjuntor-vaqueta-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/paineis-e-medicoes/medicao-disjuntor-vaqueta-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/paineis-e-medicoes/medicao-disjuntor-vaqueta-1280.webp"
+   ],
+   [
+    1920,
+    "assets/portfolio/paineis-e-medicoes/medicao-disjuntor-vaqueta-1920.webp"
+   ]
+  ],
+  "width": 2986,
+  "height": 1344,
+  "sha256": "859d0e986ea898df46e91ff422d82ad920fb0af4745cc56db36ecdbcdb5dd9e6",
+  "caption_pt": "Medição no disjuntor com luvas de vaqueta",
+  "caption_en": "Breaker measurement with leather gloves",
+  "caption_es": "Medición en el interruptor con guantes de cuero",
+  "technical_tags": [
+   "Medição"
+  ],
+  "tags_en": [
+   "Measurement"
+  ],
+  "tags_es": [
+   "Medición"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 105,
+  "isFeatured": true,
+  "featuredRank": 4,
+  "title_pt": "Medição no disjuntor",
+  "title_en": "Breaker measurement",
+  "title_es": "Medición en interruptor",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "frontal-automacao-termostato",
+  "category": "paineis-e-medicoes",
+  "src": "assets/portfolio/paineis-e-medicoes/frontal-automacao-termostato-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/paineis-e-medicoes/frontal-automacao-termostato-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/paineis-e-medicoes/frontal-automacao-termostato-1280.webp"
+   ],
+   [
+    1920,
+    "assets/portfolio/paineis-e-medicoes/frontal-automacao-termostato-1920.webp"
+   ]
+  ],
+  "width": 2174,
+  "height": 1888,
+  "sha256": "5cd0af8b42978b0f3088b55a5507ffb64b4701e126e5d49eb2f196b1b53ecaa0",
+  "caption_pt": "Frontal do quadro de automação, com termostato digital, voltímetro e chave seletora",
+  "caption_en": "Automation panel front, with digital thermostat, voltmeter and selector switch",
+  "caption_es": "Frente del tablero de automatización, con termostato digital, voltímetro y selector",
+  "technical_tags": [
+   "Automação"
+  ],
+  "tags_en": [
+   "Automation"
+  ],
+  "tags_es": [
+   "Automatización"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 13,
+  "isFeatured": true,
+  "featuredRank": 6,
+  "title_pt": "Quadro de automação",
+  "title_en": "Automation panel",
+  "title_es": "Tablero de automatización",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "quadro-geral-barramentos",
+  "category": "paineis-e-medicoes",
+  "src": "assets/portfolio/paineis-e-medicoes/quadro-geral-barramentos-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/paineis-e-medicoes/quadro-geral-barramentos-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/paineis-e-medicoes/quadro-geral-barramentos-1280.webp"
+   ]
+  ],
+  "width": 1530,
+  "height": 2720,
+  "sha256": "f1cf95d7c44495ec63b7217fd548831f4ca9980e75b320bfcba4ca15d9c232d3",
+  "caption_pt": "Quadro geral com barramentos de cobre organizados",
+  "caption_en": "Main switchboard with organized copper busbars",
+  "caption_es": "Tablero general con barras de cobre ordenadas",
+  "technical_tags": [
+   "Barramento"
+  ],
+  "tags_en": [
+   "Busbar"
+  ],
+  "tags_es": [
+   "Barras"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 80,
+  "isFeatured": true,
+  "featuredRank": 10,
+  "title_pt": "Barramentos de cobre",
+  "title_en": "Copper busbars",
+  "title_es": "Barras de cobre",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "reaperto-disjuntor-isolada",
+  "category": "paineis-e-medicoes",
+  "src": "assets/portfolio/paineis-e-medicoes/reaperto-disjuntor-isolada-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/paineis-e-medicoes/reaperto-disjuntor-isolada-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/paineis-e-medicoes/reaperto-disjuntor-isolada-1280.webp"
+   ]
+  ],
+  "width": 1530,
+  "height": 2720,
+  "sha256": "6dd70a070f5897291f680ba7b448f00b986bb7ba729a2a06aeda973b40f366c1",
+  "caption_pt": "Reaperto em disjuntor com chave isolada",
+  "caption_en": "Breaker terminal retightening with an insulated screwdriver",
+  "caption_es": "Reapriete de interruptor con destornillador aislado",
+  "technical_tags": [
+   "NR-10"
+  ],
+  "tags_en": [
+   "NR-10"
+  ],
+  "tags_es": [
+   "NR-10"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 4,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Reaperto com chave isolada",
+  "title_en": "Insulated retightening",
+  "title_es": "Reapriete aislado",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "limpeza-contatos-disjuntor",
+  "category": "paineis-e-medicoes",
+  "src": "assets/portfolio/paineis-e-medicoes/limpeza-contatos-disjuntor-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/paineis-e-medicoes/limpeza-contatos-disjuntor-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/paineis-e-medicoes/limpeza-contatos-disjuntor-1280.webp"
+   ]
+  ],
+  "width": 1530,
+  "height": 2720,
+  "sha256": "fd1ec2fa3bd8ca238dcadff40d7c69ea1d9aac42ca6f0346858bf825e18581c3",
+  "caption_pt": "Limpeza técnica dos contatos do disjuntor",
+  "caption_en": "Technical cleaning of the breaker contacts",
+  "caption_es": "Limpieza técnica de los contactos del interruptor",
+  "technical_tags": [
+   "Preventiva"
+  ],
+  "tags_en": [
+   "Preventive"
+  ],
+  "tags_es": [
+   "Preventivo"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 33,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Limpeza de contatos",
+  "title_en": "Contact cleaning",
+  "title_es": "Limpieza de contactos",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "multimetro-true-rms",
+  "category": "paineis-e-medicoes",
+  "src": "assets/portfolio/paineis-e-medicoes/multimetro-true-rms-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/paineis-e-medicoes/multimetro-true-rms-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/paineis-e-medicoes/multimetro-true-rms-1280.webp"
+   ]
+  ],
+  "width": 1344,
+  "height": 2989,
+  "sha256": "207ebd1de1cc94a71c48d64cafcbf77cf4f1700ea25644b37b0ce2fbf351853d",
+  "caption_pt": "Medição com multímetro True RMS: 221,3 V no visor",
+  "caption_en": "Measurement with a True RMS multimeter: 221.3 V on the display",
+  "caption_es": "Medición con multímetro True RMS: 221,3 V en la pantalla",
+  "technical_tags": [
+   "True RMS",
+   "Medição"
+  ],
+  "tags_en": [
+   "True RMS",
+   "Measurement"
+  ],
+  "tags_es": [
+   "True RMS",
+   "Medición"
+  ],
+  "isHeroCandidate": true,
+  "beforeAfterPairId": null,
+  "src_index": 104,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Multímetro True RMS",
+  "title_en": "True RMS multimeter",
+  "title_es": "Multímetro True RMS",
+  "fit": "contain",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "contatores-compressor-ventilador",
+  "category": "paineis-e-medicoes",
+  "src": "assets/portfolio/paineis-e-medicoes/contatores-compressor-ventilador-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/paineis-e-medicoes/contatores-compressor-ventilador-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/paineis-e-medicoes/contatores-compressor-ventilador-1280.webp"
+   ],
+   [
+    1920,
+    "assets/portfolio/paineis-e-medicoes/contatores-compressor-ventilador-1920.webp"
+   ]
+  ],
+  "width": 2675,
+  "height": 1504,
+  "sha256": "01923ebb4828d17b07765aec18d6ea203887bb206fd1c4afd1823413faff5f29",
+  "caption_pt": "Interior do quadro: contatores do compressor e do ventilador e bornes identificados",
+  "caption_en": "Inside the panel: compressor and fan contactors and labeled terminals",
+  "caption_es": "Interior del tablero: contactores del compresor y del ventilador y bornes identificados",
+  "technical_tags": [
+   "Automação"
+  ],
+  "tags_en": [
+   "Automation"
+  ],
+  "tags_es": [
+   "Automatización"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 7,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Contatores do comando",
+  "title_en": "Control contactors",
+  "title_es": "Contactores de mando",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "medicao-tensao-luvas",
+  "category": "paineis-e-medicoes",
+  "src": "assets/portfolio/paineis-e-medicoes/medicao-tensao-luvas-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/paineis-e-medicoes/medicao-tensao-luvas-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/paineis-e-medicoes/medicao-tensao-luvas-1280.webp"
+   ]
+  ],
+  "width": 1504,
+  "height": 2675,
+  "sha256": "effc069d1ff1bfac99cce8fadea9af9d20c70ac9e941ec4c3331d7495d7665b5",
+  "caption_pt": "Medição de tensão com alicate amperímetro e luvas de proteção",
+  "caption_en": "Voltage measurement with a clamp meter and protective gloves",
+  "caption_es": "Medición de tensión con pinza amperimétrica y guantes de protección",
+  "technical_tags": [
+   "Medição"
+  ],
+  "tags_en": [
+   "Measurement"
+  ],
+  "tags_es": [
+   "Medición"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 85,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Medição de tensão",
+  "title_en": "Voltage measurement",
+  "title_es": "Medición de tensión",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "manutencao-disjuntor-epi",
+  "category": "paineis-e-medicoes",
+  "src": "assets/portfolio/paineis-e-medicoes/manutencao-disjuntor-epi-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/paineis-e-medicoes/manutencao-disjuntor-epi-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/paineis-e-medicoes/manutencao-disjuntor-epi-1280.webp"
+   ],
+   [
+    1920,
+    "assets/portfolio/paineis-e-medicoes/manutencao-disjuntor-epi-1920.webp"
+   ]
+  ],
+  "width": 2720,
+  "height": 1530,
+  "sha256": "3e6a26c6b60e2917cc7912f5fe1f3d0230c3ca09bb68951932593654d0276eba",
+  "caption_pt": "Manutenção de disjuntor com capacete, óculos e luvas",
+  "caption_en": "Breaker maintenance with helmet, safety glasses and gloves",
+  "caption_es": "Mantenimiento de interruptor con casco, gafas y guantes",
+  "technical_tags": [
+   "NR-10"
+  ],
+  "tags_en": [
+   "NR-10"
+  ],
+  "tags_es": [
+   "NR-10"
+  ],
+  "isHeroCandidate": true,
+  "beforeAfterPairId": null,
+  "src_index": 67,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Manutenção de disjuntor",
+  "title_en": "Breaker maintenance",
+  "title_es": "Mantenimiento de interruptor",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "medicao-quadro-comando",
+  "category": "paineis-e-medicoes",
+  "src": "assets/portfolio/paineis-e-medicoes/medicao-quadro-comando-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/paineis-e-medicoes/medicao-quadro-comando-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/paineis-e-medicoes/medicao-quadro-comando-1280.webp"
+   ]
+  ],
+  "width": 1530,
+  "height": 2720,
+  "sha256": "9b01ff67c31d8c1b327db45433787f498173017e1f6f75b68153e3ab6cf3ac44",
+  "caption_pt": "Medição no quadro de comando, com capacete e luvas",
+  "caption_en": "Measurement at the control panel, with helmet and gloves",
+  "caption_es": "Medición en el tablero de mando, con casco y guantes",
+  "technical_tags": [
+   "NR-10"
+  ],
+  "tags_en": [
+   "NR-10"
+  ],
+  "tags_es": [
+   "NR-10"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 84,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Medição no comando",
+  "title_en": "Control panel measurement",
+  "title_es": "Medición en el mando",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "disjuntor-caixa-moldada",
+  "category": "paineis-e-medicoes",
+  "src": "assets/portfolio/paineis-e-medicoes/disjuntor-caixa-moldada-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/paineis-e-medicoes/disjuntor-caixa-moldada-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/paineis-e-medicoes/disjuntor-caixa-moldada-1280.webp"
+   ]
+  ],
+  "width": 1504,
+  "height": 2675,
+  "sha256": "0096afe5e9723c03b6cb0f8d8f9f55dfbd2e5d742e1e9b2ff4a0ead545d2bf50",
+  "caption_pt": "Disjuntor em caixa moldada instalado, com cabos organizados",
+  "caption_en": "Molded-case breaker installed, with organized cables",
+  "caption_es": "Interruptor en caja moldeada instalado, con cables ordenados",
+  "technical_tags": [
+   "Disjuntor"
+  ],
+  "tags_en": [
+   "Breaker"
+  ],
+  "tags_es": [
+   "Interruptor"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 87,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Disjuntor caixa moldada",
+  "title_en": "Molded-case breaker",
+  "title_es": "Interruptor caja moldeada",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "disjuntor-saidas-fase",
+  "category": "paineis-e-medicoes",
+  "src": "assets/portfolio/paineis-e-medicoes/disjuntor-saidas-fase-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/paineis-e-medicoes/disjuntor-saidas-fase-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/paineis-e-medicoes/disjuntor-saidas-fase-1280.webp"
+   ]
+  ],
+  "width": 1344,
+  "height": 2989,
+  "sha256": "7913502e2112e7356eaf0a6b3f7f3768d0333fde024f4329bd5cf61e72612580",
+  "caption_pt": "Disjuntor com cabos de saída identificados por fase",
+  "caption_en": "Breaker with outgoing cables identified by phase",
+  "caption_es": "Interruptor con cables de salida identificados por fase",
+  "technical_tags": [
+   "Disjuntor"
+  ],
+  "tags_en": [
+   "Breaker"
+  ],
+  "tags_es": [
+   "Interruptor"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 103,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Saídas do disjuntor",
+  "title_en": "Breaker outputs",
+  "title_es": "Salidas del interruptor",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "barramentos-cobre-disjuntor",
+  "category": "paineis-e-medicoes",
+  "src": "assets/portfolio/paineis-e-medicoes/barramentos-cobre-disjuntor-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/paineis-e-medicoes/barramentos-cobre-disjuntor-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/paineis-e-medicoes/barramentos-cobre-disjuntor-1280.webp"
+   ],
+   [
+    1920,
+    "assets/portfolio/paineis-e-medicoes/barramentos-cobre-disjuntor-1920.webp"
+   ]
+  ],
+  "width": 2720,
+  "height": 1530,
+  "sha256": "aa406ca337fd2ac9dafa057cb27fc45c10a34bb03059e8bbc793c7e8e1f03f4d",
+  "caption_pt": "Barramentos de cobre e terminais do disjuntor geral",
+  "caption_en": "Copper busbars and main breaker terminals",
+  "caption_es": "Barras de cobre y terminales del interruptor general",
+  "technical_tags": [
+   "Barramento"
+  ],
+  "tags_en": [
+   "Busbar"
+  ],
+  "tags_es": [
+   "Barras"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 79,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Terminais do disjuntor geral",
+  "title_en": "Main breaker terminals",
+  "title_es": "Terminales del general",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "quadro-comando-fiacao",
+  "category": "paineis-e-medicoes",
+  "src": "assets/portfolio/paineis-e-medicoes/quadro-comando-fiacao-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/paineis-e-medicoes/quadro-comando-fiacao-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/paineis-e-medicoes/quadro-comando-fiacao-1280.webp"
+   ]
+  ],
+  "width": 1504,
+  "height": 2675,
+  "sha256": "e874ae70532386f6eec8f8386d7c18cf2684d30ec2798b44f8c3ae88d3f7354e",
+  "caption_pt": "Quadro de comando com fiação identificada",
+  "caption_en": "Control panel with labeled wiring",
+  "caption_es": "Tablero de mando con cableado identificado",
+  "technical_tags": [
+   "Painel"
+  ],
+  "tags_en": [
+   "Panel"
+  ],
+  "tags_es": [
+   "Tablero"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 86,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Fiação identificada",
+  "title_en": "Labeled wiring",
+  "title_es": "Cableado identificado",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "quadro-distribuicao-externo",
+  "category": "paineis-e-medicoes",
+  "src": "assets/portfolio/paineis-e-medicoes/quadro-distribuicao-externo-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/paineis-e-medicoes/quadro-distribuicao-externo-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/paineis-e-medicoes/quadro-distribuicao-externo-1280.webp"
+   ]
+  ],
+  "width": 1344,
+  "height": 2989,
+  "sha256": "9715d6f42fc2cf36f2f6f75e259eae7ce2a23b464d8de7a6421714e759a4c7f2",
+  "caption_pt": "Ajuste de conexões em quadro de distribuição externo",
+  "caption_en": "Connection adjustment on an outdoor distribution board",
+  "caption_es": "Ajuste de conexiones en tablero de distribución exterior",
+  "technical_tags": [
+   "Painel"
+  ],
+  "tags_en": [
+   "Panel"
+  ],
+  "tags_es": [
+   "Tablero"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 111,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Quadro de distribuição",
+  "title_en": "Distribution board",
+  "title_es": "Tablero de distribución",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "alicate-amperimetro-quadro",
+  "category": "paineis-e-medicoes",
+  "src": "assets/portfolio/paineis-e-medicoes/alicate-amperimetro-quadro-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/paineis-e-medicoes/alicate-amperimetro-quadro-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/paineis-e-medicoes/alicate-amperimetro-quadro-1280.webp"
+   ]
+  ],
+  "width": 1504,
+  "height": 2675,
+  "sha256": "afd87b5914a608039e7f8324f2d95da87ed62a34c38395ad38817243cb3e72a8",
+  "caption_pt": "Medição com alicate amperímetro no quadro",
+  "caption_en": "Clamp meter measurement at the panel",
+  "caption_es": "Medición con pinza amperimétrica en el tablero",
+  "technical_tags": [
+   "Medição"
+  ],
+  "tags_en": [
+   "Measurement"
+  ],
+  "tags_es": [
+   "Medición"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 36,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Alicate amperímetro",
+  "title_en": "Clamp meter",
+  "title_es": "Pinza amperimétrica",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "quadro-aberto-porta-comando",
+  "category": "paineis-e-medicoes",
+  "src": "assets/portfolio/paineis-e-medicoes/quadro-aberto-porta-comando-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/paineis-e-medicoes/quadro-aberto-porta-comando-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/paineis-e-medicoes/quadro-aberto-porta-comando-1280.webp"
+   ],
+   [
+    1920,
+    "assets/portfolio/paineis-e-medicoes/quadro-aberto-porta-comando-1920.webp"
+   ]
+  ],
+  "width": 2675,
+  "height": 1504,
+  "sha256": "c2bdbbb7cb9b2ec8427c34258b9647f195fc7362b89d57a27bedc07a7a64cf07",
+  "caption_pt": "Quadro aberto, com porta de comando e fiação organizada",
+  "caption_en": "Open panel, with control door and organized wiring",
+  "caption_es": "Tablero abierto, con puerta de mando y cableado ordenado",
+  "technical_tags": [
+   "Automação"
+  ],
+  "tags_en": [
+   "Automation"
+  ],
+  "tags_es": [
+   "Automatización"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 18,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Quadro de comando aberto",
+  "title_en": "Open control panel",
+  "title_es": "Tablero de mando abierto",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "quadro-operacao-fases",
+  "category": "paineis-e-medicoes",
+  "src": "assets/portfolio/paineis-e-medicoes/quadro-operacao-fases-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/paineis-e-medicoes/quadro-operacao-fases-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/paineis-e-medicoes/quadro-operacao-fases-1280.webp"
+   ]
+  ],
+  "width": 1504,
+  "height": 2697,
+  "sha256": "0c838ea956dc8848bd9a5ac9cdc31fb02814a3ae7511035a06657d683ccc9c7d",
+  "caption_pt": "Quadro em operação, com supervisão das três fases e da temperatura",
+  "caption_en": "Panel in operation, monitoring all three phases and the temperature",
+  "caption_es": "Tablero en operación, con supervisión de las tres fases y de la temperatura",
+  "technical_tags": [
+   "Automação"
+  ],
+  "tags_en": [
+   "Automation"
+  ],
+  "tags_es": [
+   "Automatización"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 21,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Supervisão das fases",
+  "title_en": "Phase monitoring",
+  "title_es": "Supervisión de fases",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "estator-rebobinado-depois",
+  "category": "motores-e-oficina",
+  "src": "assets/portfolio/motores-e-oficina/estator-rebobinado-depois-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/motores-e-oficina/estator-rebobinado-depois-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/motores-e-oficina/estator-rebobinado-depois-1280.webp"
+   ]
+  ],
+  "width": 1752,
+  "height": 2336,
+  "sha256": "7665ddd915784922da6283e91222afdcd2eb2cc2c6e847b992fb2cfb04110972",
+  "caption_pt": "Estator rebobinado, isolado e envernizado",
+  "caption_en": "Stator rewound, insulated and varnished",
+  "caption_es": "Estator rebobinado, aislado y barnizado",
+  "technical_tags": [
+   "Rebobinamento"
+  ],
+  "tags_en": [
+   "Rewinding"
+  ],
+  "tags_es": [
+   "Rebobinado"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": "estator",
+  "src_index": 114,
+  "isFeatured": true,
+  "featuredRank": 2,
+  "title_pt": "Estator rebobinado",
+  "title_en": "Rewound stator",
+  "title_es": "Estator rebobinado",
+  "fit": "cover",
+  "focal": "50% 40%"
+ },
+ {
+  "id": "estator-queimado-antes",
+  "category": "motores-e-oficina",
+  "src": "assets/portfolio/motores-e-oficina/estator-queimado-antes-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/motores-e-oficina/estator-queimado-antes-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/motores-e-oficina/estator-queimado-antes-1280.webp"
+   ]
+  ],
+  "width": 1504,
+  "height": 2675,
+  "sha256": "fcd60f64d5337e40baccc21d05aad2915267a4d579d9f9e4d6af266bdc5dc39e",
+  "caption_pt": "Estator com bobinas queimadas, antes do rebobinamento",
+  "caption_en": "Stator with burnt coils, before rewinding",
+  "caption_es": "Estator con bobinas quemadas, antes del rebobinado",
+  "technical_tags": [
+   "Rebobinamento"
+  ],
+  "tags_en": [
+   "Rewinding"
+  ],
+  "tags_es": [
+   "Rebobinado"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": "estator",
+  "src_index": 113,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Estator queimado",
+  "title_en": "Burnt stator",
+  "title_es": "Estator quemado",
+  "fit": "cover",
+  "focal": "50% 45%"
+ },
+ {
+  "id": "extracao-rolamento-saca-polia",
+  "category": "motores-e-oficina",
+  "src": "assets/portfolio/motores-e-oficina/extracao-rolamento-saca-polia-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/motores-e-oficina/extracao-rolamento-saca-polia-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/motores-e-oficina/extracao-rolamento-saca-polia-1280.webp"
+   ]
+  ],
+  "width": 1530,
+  "height": 2720,
+  "sha256": "592ed9e05552521245f29bc5f5658cf5afed6e56156f539ffc17e36c00fbc789",
+  "caption_pt": "Extração de rolamento com saca-polia",
+  "caption_en": "Bearing removal with a pulley puller",
+  "caption_es": "Extracción de rodamiento con extractor de poleas",
+  "technical_tags": [
+   "Oficina"
+  ],
+  "tags_en": [
+   "Workshop"
+  ],
+  "tags_es": [
+   "Taller"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 112,
+  "isFeatured": true,
+  "featuredRank": 8,
+  "title_pt": "Extração de rolamento",
+  "title_en": "Bearing removal",
+  "title_es": "Extracción de rodamiento",
+  "fit": "cover",
+  "focal": "55% 50%"
+ },
+ {
+  "id": "motor-instalado-polia",
+  "category": "motores-e-oficina",
+  "src": "assets/portfolio/motores-e-oficina/motor-instalado-polia-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/motores-e-oficina/motor-instalado-polia-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/motores-e-oficina/motor-instalado-polia-1280.webp"
+   ]
+  ],
+  "width": 1504,
+  "height": 2675,
+  "sha256": "149b8d6910a42a2aff0244def49e3e39b17c39bbd7cdd0c6cefc1dd00a4c6f84",
+  "caption_pt": "Motor recondicionado instalado, com a polia do ventilador",
+  "caption_en": "Refurbished motor installed, with the fan pulley",
+  "caption_es": "Motor reacondicionado instalado, con la polea del ventilador",
+  "technical_tags": [
+   "Recondicionado"
+  ],
+  "tags_en": [
+   "Refurbished"
+  ],
+  "tags_es": [
+   "Reacondicionado"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 42,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Motor recondicionado",
+  "title_en": "Refurbished motor",
+  "title_es": "Motor reacondicionado",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "estator-enrolamento-antigo",
+  "category": "motores-e-oficina",
+  "src": "assets/portfolio/motores-e-oficina/estator-enrolamento-antigo-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/motores-e-oficina/estator-enrolamento-antigo-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/motores-e-oficina/estator-enrolamento-antigo-1280.webp"
+   ]
+  ],
+  "width": 1530,
+  "height": 2720,
+  "sha256": "93b54b74f3c311b0a3a040bdcf98da6ad30ab0349416231f731f32531151cf4a",
+  "caption_pt": "Estator com o enrolamento antigo, antes da recuperação",
+  "caption_en": "Stator with the old winding, before refurbishment",
+  "caption_es": "Estator con el bobinado antiguo, antes de la recuperación",
+  "technical_tags": [
+   "Rebobinamento"
+  ],
+  "tags_en": [
+   "Rewinding"
+  ],
+  "tags_es": [
+   "Rebobinado"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 24,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Estator antes da recuperação",
+  "title_en": "Stator before repair",
+  "title_es": "Estator antes de reparar",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "motor-polia-correia",
+  "category": "motores-e-oficina",
+  "src": "assets/portfolio/motores-e-oficina/motor-polia-correia-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/motores-e-oficina/motor-polia-correia-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/motores-e-oficina/motor-polia-correia-1280.webp"
+   ]
+  ],
+  "width": 1504,
+  "height": 2697,
+  "sha256": "ae905b9f65fd0e2dda981b8e4d237f31cc035e14c69ea2c139bbc85fad0a79b6",
+  "caption_pt": "Motor com polia e correia no fan coil",
+  "caption_en": "Motor with pulley and belt in the fan coil",
+  "caption_es": "Motor con polea y correa en el fan coil",
+  "technical_tags": [
+   "Motores"
+  ],
+  "tags_en": [
+   "Motors"
+  ],
+  "tags_es": [
+   "Motores"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 22,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Motor com polia e correia",
+  "title_en": "Motor with pulley and belt",
+  "title_es": "Motor con polea y correa",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "cabine-mt-luvas-capacete",
+  "category": "equipe-e-qsms",
+  "src": "assets/portfolio/equipe-e-qsms/cabine-mt-luvas-capacete-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/equipe-e-qsms/cabine-mt-luvas-capacete-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/equipe-e-qsms/cabine-mt-luvas-capacete-1280.webp"
+   ]
+  ],
+  "width": 1530,
+  "height": 2720,
+  "sha256": "bc6df5bbd9c3c84d2fd0752e654dcfe78116b95beec02b458d5f19174469a0c3",
+  "caption_pt": "Técnico com luvas e capacete na cabine de média tensão",
+  "caption_en": "Technician with gloves and helmet in the medium-voltage room",
+  "caption_es": "Técnico con guantes y casco en la cabina de media tensión",
+  "technical_tags": [
+   "NR-10"
+  ],
+  "tags_en": [
+   "NR-10"
+  ],
+  "tags_es": [
+   "NR-10"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 65,
+  "isFeatured": true,
+  "featuredRank": 12,
+  "title_pt": "EPI na cabine MT",
+  "title_en": "PPE in the MV room",
+  "title_es": "EPP en la cabina MT",
+  "fit": "cover",
+  "focal": "50% 25%"
+ },
+ {
+  "id": "cinto-paraquedista-talabarte",
+  "category": "equipe-e-qsms",
+  "src": "assets/portfolio/equipe-e-qsms/cinto-paraquedista-talabarte-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/equipe-e-qsms/cinto-paraquedista-talabarte-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/equipe-e-qsms/cinto-paraquedista-talabarte-1280.webp"
+   ]
+  ],
+  "width": 1344,
+  "height": 2987,
+  "sha256": "4c65140b85a8db22903485a819570f186cd9e75ca6bbbed1964fcb712b8b64e7",
+  "caption_pt": "Técnico com cinto paraquedista e talabarte antes do trabalho em altura",
+  "caption_en": "Technician with full-body harness and lanyard before working at height",
+  "caption_es": "Técnico con arnés de cuerpo entero y cabo de vida antes del trabajo en altura",
+  "technical_tags": [
+   "NR-35"
+  ],
+  "tags_en": [
+   "NR-35"
+  ],
+  "tags_es": [
+   "NR-35"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 2,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Cinto e talabarte",
+  "title_en": "Harness and lanyard",
+  "title_es": "Arnés y cabo de vida",
+  "fit": "cover",
+  "focal": "50% 25%"
+ },
+ {
+  "id": "manutencao-condensadora",
+  "category": "equipe-e-qsms",
+  "src": "assets/portfolio/equipe-e-qsms/manutencao-condensadora-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/equipe-e-qsms/manutencao-condensadora-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/equipe-e-qsms/manutencao-condensadora-1280.webp"
+   ]
+  ],
+  "width": 1504,
+  "height": 2675,
+  "sha256": "6befb21d450d767806adafc75e5eeb25124f5346c56f34e367c7f19d3d9a24c9",
+  "caption_pt": "Manutenção de condensadora com EPI",
+  "caption_en": "Condensing unit maintenance in PPE",
+  "caption_es": "Mantenimiento de condensadora con EPP",
+  "technical_tags": [
+   "Climatização"
+  ],
+  "tags_en": [
+   "HVAC"
+  ],
+  "tags_es": [
+   "Climatización"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 9,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Manutenção de condensadora",
+  "title_en": "Condensing unit service",
+  "title_es": "Mantenimiento de condensadora",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "preparacao-terrometro",
+  "category": "equipe-e-qsms",
+  "src": "assets/portfolio/equipe-e-qsms/preparacao-terrometro-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/equipe-e-qsms/preparacao-terrometro-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/equipe-e-qsms/preparacao-terrometro-1280.webp"
+   ]
+  ],
+  "width": 1344,
+  "height": 2989,
+  "sha256": "f8f43eff1b87920ea658c1fd09564b27fcb3e203643a8f56fa6c76cf8c063b55",
+  "caption_pt": "Preparação do terrômetro para a medição de aterramento",
+  "caption_en": "Setting up the earth tester for the grounding measurement",
+  "caption_es": "Preparación del telurómetro para la medición de puesta a tierra",
+  "technical_tags": [
+   "Aterramento"
+  ],
+  "tags_en": [
+   "Grounding"
+  ],
+  "tags_es": [
+   "Puesta a tierra"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 92,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Preparação do terrômetro",
+  "title_en": "Earth tester setup",
+  "title_es": "Preparación del telurómetro",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "inspecao-lanterna-cabeca",
+  "category": "equipe-e-qsms",
+  "src": "assets/portfolio/equipe-e-qsms/inspecao-lanterna-cabeca-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/equipe-e-qsms/inspecao-lanterna-cabeca-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/equipe-e-qsms/inspecao-lanterna-cabeca-1280.webp"
+   ]
+  ],
+  "width": 1530,
+  "height": 2720,
+  "sha256": "54526c7232bd34c7d542688dd9b0186b3a8d7e92263d62d0184bd46ee0384edc",
+  "caption_pt": "Inspeção de quadro com lanterna de cabeça e EPI",
+  "caption_en": "Panel inspection with a headlamp and PPE",
+  "caption_es": "Inspección de tablero con linterna frontal y EPP",
+  "technical_tags": [
+   "NR-10"
+  ],
+  "tags_en": [
+   "NR-10"
+  ],
+  "tags_es": [
+   "NR-10"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 83,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Inspeção com lanterna",
+  "title_en": "Headlamp inspection",
+  "title_es": "Inspección con linterna",
+  "fit": "cover",
+  "focal": "50% 35%"
+ },
+ {
+  "id": "equipe-climatizacao",
+  "category": "equipe-e-qsms",
+  "src": "assets/portfolio/equipe-e-qsms/equipe-climatizacao-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/equipe-e-qsms/equipe-climatizacao-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/equipe-e-qsms/equipe-climatizacao-1280.webp"
+   ]
+  ],
+  "width": 1504,
+  "height": 2675,
+  "sha256": "a31b9c2e7e6e264a5e35159290af2c1f837c45a5ecb6adf08e22a57acbcda0d8",
+  "caption_pt": "Equipe da JLA na manutenção de climatização",
+  "caption_en": "JLA crew on HVAC maintenance",
+  "caption_es": "Equipo de JLA en el mantenimiento de climatización",
+  "technical_tags": [
+   "Climatização"
+  ],
+  "tags_en": [
+   "HVAC"
+  ],
+  "tags_es": [
+   "Climatización"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 10,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Equipe de climatização",
+  "title_en": "HVAC crew",
+  "title_es": "Equipo de climatización",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "conexao-climatizacao-luvas",
+  "category": "equipe-e-qsms",
+  "src": "assets/portfolio/equipe-e-qsms/conexao-climatizacao-luvas-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/equipe-e-qsms/conexao-climatizacao-luvas-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/equipe-e-qsms/conexao-climatizacao-luvas-1280.webp"
+   ]
+  ],
+  "width": 1504,
+  "height": 2675,
+  "sha256": "87e77456c859dc4e4ca2d03887606df0e46774d2a87826972dd68984f0934541",
+  "caption_pt": "Conexão de unidade de climatização com capacete e luvas",
+  "caption_en": "HVAC unit connection with helmet and gloves",
+  "caption_es": "Conexión de unidad de climatización con casco y guantes",
+  "technical_tags": [
+   "Climatização"
+  ],
+  "tags_en": [
+   "HVAC"
+  ],
+  "tags_es": [
+   "Climatización"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 15,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Conexão com EPI",
+  "title_en": "Connection in PPE",
+  "title_es": "Conexión con EPP",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "especialista-cabine-mt",
+  "category": "equipe-e-qsms",
+  "src": "assets/portfolio/equipe-e-qsms/especialista-cabine-mt-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/equipe-e-qsms/especialista-cabine-mt-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/equipe-e-qsms/especialista-cabine-mt-1280.webp"
+   ]
+  ],
+  "width": 1530,
+  "height": 2720,
+  "sha256": "2e359dab7c0fbeadb0f5d3255f5c4aa058c8ca459b7c6c0f83f6b1dfd8cf97b7",
+  "caption_pt": "Especialista da JLA, com EPI completo, na cabine de média tensão",
+  "caption_en": "JLA specialist, in full PPE, in the medium-voltage room",
+  "caption_es": "Especialista de JLA, con EPP completo, en la cabina de media tensión",
+  "technical_tags": [
+   "NR-10"
+  ],
+  "tags_en": [
+   "NR-10"
+  ],
+  "tags_es": [
+   "NR-10"
+  ],
+  "isHeroCandidate": true,
+  "beforeAfterPairId": null,
+  "src_index": 69,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Especialista na cabine MT",
+  "title_en": "Specialist in the MV room",
+  "title_es": "Especialista en cabina MT",
+  "fit": "cover",
+  "focal": "50% 20%"
+ },
+ {
+  "id": "escada-trabalho-altura",
+  "category": "equipe-e-qsms",
+  "src": "assets/portfolio/equipe-e-qsms/escada-trabalho-altura-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/equipe-e-qsms/escada-trabalho-altura-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/equipe-e-qsms/escada-trabalho-altura-1280.webp"
+   ]
+  ],
+  "width": 1344,
+  "height": 2989,
+  "sha256": "745222ee808c9015ed69fde0cd0095f336335ea548eda76aacf4e98d7fb12d26",
+  "caption_pt": "Técnico posiciona a escada para o trabalho em altura no poste",
+  "caption_en": "Technician positions the ladder for work at height on the pole",
+  "caption_es": "Técnico posiciona la escalera para el trabajo en altura en el poste",
+  "technical_tags": [
+   "NR-35"
+  ],
+  "tags_en": [
+   "NR-35"
+  ],
+  "tags_es": [
+   "NR-35"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 93,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Escada para trabalho em altura",
+  "title_en": "Ladder for work at height",
+  "title_es": "Escalera para trabajo en altura",
+  "fit": "cover",
+  "focal": "50% 35%"
+ },
+ {
+  "id": "usina-fv-cobertura",
+  "category": "energia-solar",
+  "src": "assets/portfolio/energia-solar/usina-fv-cobertura-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/energia-solar/usina-fv-cobertura-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/energia-solar/usina-fv-cobertura-1280.webp"
+   ],
+   [
+    1920,
+    "assets/portfolio/energia-solar/usina-fv-cobertura-1920.webp"
+   ]
+  ],
+  "width": 2986,
+  "height": 1344,
+  "sha256": "8d6e0424ee88e13d3c897f5646644de6352a889a50a445d31cebf3cfcbbafc54",
+  "caption_pt": "Usina fotovoltaica em cobertura metálica",
+  "caption_en": "Photovoltaic plant on a metal roof",
+  "caption_es": "Planta fotovoltaica en cubierta metálica",
+  "technical_tags": [
+   "Energia solar"
+  ],
+  "tags_en": [
+   "Solar energy"
+  ],
+  "tags_es": [
+   "Energía solar"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 34,
+  "isFeatured": true,
+  "featuredRank": 11,
+  "title_pt": "Usina fotovoltaica",
+  "title_en": "Photovoltaic plant",
+  "title_es": "Planta fotovoltaica",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "inversor-fv-quadro-ca",
+  "category": "energia-solar",
+  "src": "assets/portfolio/energia-solar/inversor-fv-quadro-ca-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/energia-solar/inversor-fv-quadro-ca-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/energia-solar/inversor-fv-quadro-ca-1280.webp"
+   ]
+  ],
+  "width": 1344,
+  "height": 2986,
+  "sha256": "a54467ab7f224d20c4b889e0f258b6a1c50b65274f589fedf52130cf737c5f80",
+  "caption_pt": "Inversor fotovoltaico e quadro CA",
+  "caption_en": "Photovoltaic inverter and AC panel",
+  "caption_es": "Inversor fotovoltaico y tablero CA",
+  "technical_tags": [
+   "Energia solar"
+  ],
+  "tags_en": [
+   "Solar energy"
+  ],
+  "tags_es": [
+   "Energía solar"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 37,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Inversor fotovoltaico",
+  "title_en": "PV inverter",
+  "title_es": "Inversor fotovoltaico",
+  "fit": "cover",
+  "focal": "50% 50%"
+ },
+ {
+  "id": "modulos-fv-telhado",
+  "category": "energia-solar",
+  "src": "assets/portfolio/energia-solar/modulos-fv-telhado-960.jpg",
+  "srcset": [
+   [
+    640,
+    "assets/portfolio/energia-solar/modulos-fv-telhado-640.webp"
+   ],
+   [
+    1280,
+    "assets/portfolio/energia-solar/modulos-fv-telhado-1280.webp"
+   ],
+   [
+    1920,
+    "assets/portfolio/energia-solar/modulos-fv-telhado-1920.webp"
+   ]
+  ],
+  "width": 2986,
+  "height": 1344,
+  "sha256": "12e606e72e63d1bf9966e374d3ed42c9211b1b897f2fd92065afc8a0cd4b1c75",
+  "caption_pt": "Módulos fotovoltaicos em telhado",
+  "caption_en": "Photovoltaic modules on the roof",
+  "caption_es": "Módulos fotovoltaicos en el techo",
+  "technical_tags": [
+   "Energia solar"
+  ],
+  "tags_en": [
+   "Solar energy"
+  ],
+  "tags_es": [
+   "Energía solar"
+  ],
+  "isHeroCandidate": false,
+  "beforeAfterPairId": null,
+  "src_index": 35,
+  "isFeatured": false,
+  "featuredRank": null,
+  "title_pt": "Módulos fotovoltaicos",
+  "title_en": "PV modules",
+  "title_es": "Módulos fotovoltaicos",
+  "fit": "cover",
+  "focal": "50% 50%"
+ }
+]
