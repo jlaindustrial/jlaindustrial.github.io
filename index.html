@@ -281,28 +281,33 @@ footer .v{max-width:46ch}
 .vfeat,.vt{position:relative;margin:0;padding:0;border:0;border-bottom:3px solid var(--gold);border-radius:3px;overflow:hidden;cursor:pointer;text-align:left;font:inherit;color:var(--white);background:var(--navy)}
 .vfeat{display:block;width:100%;margin-top:34px;background:#060E1A}
 .vfeat video{display:block;width:100%;aspect-ratio:21/9;object-fit:cover;background:#060E1A}
-.vfeat .ov{position:absolute;left:0;right:0;bottom:0;display:block;padding:72px clamp(14px,2.4vw,28px) 18px;background:linear-gradient(0deg,#0B192CF2 0%,#0B192C00 100%)}
-.vfeat .ov span{display:block;font:800 clamp(19px,2.1vw,26px)/1.2 "Archivo",sans-serif}
-.vrail{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:14px}
+.vfeat .ov{position:absolute;left:0;right:0;bottom:0;display:block;padding:96px clamp(14px,2.4vw,28px) clamp(16px,2vw,24px);background:linear-gradient(0deg,#0B192C 0%,#0B192CF7 58%,#0B192C00 100%)}
+.vfeat .ov>span:not(.vgo){display:block;font:800 clamp(21px,2.6vw,34px)/1.15 "Archivo",sans-serif}
+.vgo{display:inline-flex;align-items:center;gap:10px;margin-top:14px;min-height:46px;padding:0 20px;border-radius:4px;background:var(--gold);color:var(--navy);font:700 15.5px/1 "Hanken Grotesk",sans-serif}
+.vfeat:hover .vgo{background:#D8B565}
+.vrail{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:14px}
 .vt{display:flex;flex-direction:column}
 .vt video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#060E1A}
 .vt .ov{display:block;flex:1;padding:11px 12px 13px}
 .vt .ov span{display:block;font:700 14.5px/1.3 "Hanken Grotesk",sans-serif}
 .vfeat .ov b,.vt .ov b{display:block;font:700 11.5px/1 "Hanken Grotesk",sans-serif;color:var(--gold);margin-bottom:6px;letter-spacing:.02em}
+.vfeat .ov b{font-size:13px;margin-bottom:8px}
 .vfeat:focus-visible,.vt:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.vpl{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;background:#0B192CD9;display:grid;place-items:center;pointer-events:none}
+.vpl{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;background:#0B192CD9;color:var(--gold);display:grid;place-items:center;pointer-events:none}
 .vnote{color:var(--steel);font-size:14.5px;margin-top:14px}
 .vv .lb-fig video{display:block;max-width:100%;max-height:calc(100vh - 190px);max-height:calc(100dvh - 190px);width:auto;height:auto;margin:auto;background:#000}
 .vv .lb-cap b{color:var(--gold);margin-right:8px}
-@media(max-width:1000px){.vrail{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:640px){.vfeat video{aspect-ratio:4/3}.vrail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-right:calc(-1*max(5vw,18px));padding-right:max(5vw,18px);scrollbar-width:none}.vrail::-webkit-scrollbar{display:none}.vt{flex:0 0 62%;scroll-snap-align:start}}
+footer .fl{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer .fl a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1000px){.vrail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-right:calc(-1*max(5vw,18px));padding-right:max(5vw,18px);scrollbar-width:none}.vrail::-webkit-scrollbar{display:none}.vt{flex:0 0 30%;scroll-snap-align:start}}
+@media(max-width:640px){.vfeat video{aspect-ratio:16/9}.vfeat .ov{padding-top:56px}.vgo{min-height:42px;padding:0 16px;font-size:14.5px;margin-top:10px}.vt{flex:0 0 62%}}
 .hero .sub{max-width:460px;text-shadow:0 1px 10px #0B1628B3}
 </style>
 </head>
 <body>
 <header class="nav" id="nav"><div class="wrap">
   <a class="logo" href="#inicio"><svg width="40" height="40" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="4" fill="#C8A24C"/><path d="M19 5 9 19h7l-2 10 11-15h-7z" fill="#0B192C"/></svg><span>JLA <span data-i="brand">Automação Industrial</span><small data-i="tag">Engenharia elétrica, automação e climatização</small></span></a>
-  <nav id="mn" data-ia="nav_l" aria-label="Seções"><a href="#servicos" data-i="n1">Serviços</a><a href="#casos" data-i="n2">Casos reais</a><a href="#videos" data-i="n8">Vídeos</a><a href="#galeria" data-i="n7">Galeria</a><a href="#atuacao" data-i="n3">Atuação</a><a href="#compras" data-i="n4">Compras</a><a href="#politica" data-i="n5">Política</a><a href="#lideranca" data-i="n6">Liderança</a><div class="lang" role="group" data-ia="lang_l" aria-label="Idioma"><button type="button" data-l="pt" aria-pressed="true">PT</button><button type="button" data-l="en" aria-pressed="false">EN</button><button type="button" data-l="es" aria-pressed="false">ES</button></div></nav>
+  <nav id="mn" data-ia="nav_l" aria-label="Seções"><a href="#servicos" data-i="n1">Serviços</a><a href="#casos" data-i="n2">Casos reais</a><a href="#videos" data-i="n8">Em campo</a><a href="#atuacao" data-i="n3">Atuação</a><a href="#compras" data-i="n4">Compras</a><div class="lang" role="group" data-ia="lang_l" aria-label="Idioma"><button type="button" data-l="pt" aria-pressed="true">PT</button><button type="button" data-l="en" aria-pressed="false">EN</button><button type="button" data-l="es" aria-pressed="false">ES</button></div></nav>
   <div class="lang" role="group" data-ia="lang_l" aria-label="Idioma"><button type="button" data-l="pt" aria-pressed="true">PT</button><button type="button" data-l="en" aria-pressed="false">EN</button><button type="button" data-l="es" aria-pressed="false">ES</button></div>
   <a class="btn gold" href="#contato" data-i="cta">Solicitar proposta</a>
   <button type="button" class="mb" id="mb" aria-expanded="false" aria-controls="mn" data-ia="menu_l" aria-label="Abrir menu"><i></i></button>
@@ -405,10 +410,10 @@ footer .v{max-width:46ch}
 <section class="band" id="videos"><div class="wrap">
   <div class="rule"></div>
   <h2 data-i="v_h">A JLA em campo, em vídeo</h2>
-  <p class="lead" data-i="v_l">Registros reais da equipe em serviço: trabalho em altura, cabine de média tensão e usinas solares. Sem atores e sem banco de imagens.</p>
-  <button type="button" class="vfeat" data-v="0"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="assets/video/solar-aereo.jpg"><source src="assets/video/solar-aereo.mp4" type="video/mp4"></video><i class="vpl" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="#C8A24C"><path d="M7 4v16l13-8z"/></svg></i><span class="ov"><b data-i="v_t3">Energia solar</b><span data-i="v0t">Usinas solares vistas de cima</span></span></button>
-  <div class="vrail" id="vrail"><button type="button" class="vt" data-v="1"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="assets/video/alta-tensao.jpg"><source src="assets/video/alta-tensao.mp4" type="video/mp4"></video><i class="vpl" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="#C8A24C"><path d="M7 4v16l13-8z"/></svg></i><span class="ov"><b data-i="v_t1">Média tensão</b><span data-i="v1t">Poste e transformador: trabalho em altura</span></span></button><button type="button" class="vt" data-v="2"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="assets/video/cabine-mt.jpg"><source src="assets/video/cabine-mt.mp4" type="video/mp4"></video><i class="vpl" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="#C8A24C"><path d="M7 4v16l13-8z"/></svg></i><span class="ov"><b data-i="v_t1">Média tensão</b><span data-i="v2t">Cabine de média tensão: terminações e megômetro</span></span></button><button type="button" class="vt" data-v="3"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="assets/video/engenharia-em-campo.jpg"><source src="assets/video/engenharia-em-campo.mp4" type="video/mp4"></video><i class="vpl" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="#C8A24C"><path d="M7 4v16l13-8z"/></svg></i><span class="ov"><b data-i="v_t2">Engenharia</b><span data-i="v3t">Acervo de campo: MT, termografia, medição e motores</span></span></button><button type="button" class="vt" data-v="4"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="assets/video/string-box.jpg"><source src="assets/video/string-box.mp4" type="video/mp4"></video><i class="vpl" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="#C8A24C"><path d="M7 4v16l13-8z"/></svg></i><span class="ov"><b data-i="v_t3">Energia solar</b><span data-i="v4t">Proteção da usina: string box e DPS</span></span></button><button type="button" class="vt" data-v="5"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="assets/video/usina-solar.jpg"><source src="assets/video/usina-solar.mp4" type="video/mp4"></video><i class="vpl" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="#C8A24C"><path d="M7 4v16l13-8z"/></svg></i><span class="ov"><b data-i="v_t3">Energia solar</b><span data-i="v5t">Usina solar instalada em Manaus</span></span></button><button type="button" class="vt" data-v="6"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="assets/video/antes-depois.jpg"><source src="assets/video/antes-depois.mp4" type="video/mp4"></video><i class="vpl" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="#C8A24C"><path d="M7 4v16l13-8z"/></svg></i><span class="ov"><b data-i="v_t4">JL Solar</b><span data-i="v6t">Lavagem de placas: antes e depois</span></span></button></div>
-  <p class="vnote" data-i="v_n">Vídeos sem som. Selecione um para ampliar.</p>
+  <p class="lead" data-i="v_l">O filme da empresa e os registros reais da equipe em serviço: média tensão, trabalho em altura e energia solar. Sem atores e sem banco de imagens.</p>
+  <button type="button" class="vfeat" data-v="0" data-snd="1" data-full="assets/video/filme-jla.mp4"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="assets/video/filme-jla.jpg"><source src="assets/video/filme-teaser.mp4" type="video/mp4"></video><span class="ov"><b data-i="v_t0">Filme institucional</b><span data-i="v0t">Quem mantém a indústria ligada?</span><span class="vgo"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><span data-i="v_go">Assistir com som</span></span></span></button>
+  <div class="vrail" id="vrail"><button type="button" class="vt" data-v="1"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="assets/video/alta-tensao.jpg"><source src="assets/video/alta-tensao.mp4" type="video/mp4"></video><i class="vpl" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></i><span class="ov"><b data-i="v_t1">Média tensão</b><span data-i="v1t">Poste e transformador: trabalho em altura</span></span></button><button type="button" class="vt" data-v="2"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="assets/video/cabine-mt.jpg"><source src="assets/video/cabine-mt.mp4" type="video/mp4"></video><i class="vpl" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></i><span class="ov"><b data-i="v_t1">Média tensão</b><span data-i="v2t">Cabine de média tensão: luva, cabo e megômetro</span></span></button><button type="button" class="vt" data-v="3"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="assets/video/engenharia-em-campo.jpg"><source src="assets/video/engenharia-em-campo.mp4" type="video/mp4"></video><i class="vpl" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></i><span class="ov"><b data-i="v_t2">Engenharia</b><span data-i="v3t">Acervo de campo: MT, termografia, medição e motores</span></span></button><button type="button" class="vt" data-v="4"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="assets/video/solar-aereo.jpg"><source src="assets/video/solar-aereo.mp4" type="video/mp4"></video><i class="vpl" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></i><span class="ov"><b data-i="v_t3">Energia solar</b><span data-i="v4t">Usinas solares vistas de cima</span></span></button><button type="button" class="vt" data-v="5"><video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" poster="assets/video/string-box.jpg"><source src="assets/video/string-box.mp4" type="video/mp4"></video><i class="vpl" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></i><span class="ov"><b data-i="v_t3">Energia solar</b><span data-i="v5t">Proteção da usina: string box e DPS</span></span></button></div>
+  <p class="vnote" data-i="v_n">O filme toca com som. Os registros de campo são sem som. Selecione um para ampliar.</p>
 </div></section>
 
 <section class="band paper" id="galeria"><div class="wrap">
@@ -550,6 +555,7 @@ footer .v{max-width:46ch}
 <footer><div class="wrap">
   <div><strong>JLA Elétrica e Manutenção Ltda</strong><br>JLA <span data-i="brand">Automação Industrial</span><br>CNPJ 49.516.880/0001-42<br><span data-i="ft_a">Manaus, Amazonas, Brasil</span></div>
   <div class="v"><em data-i="vs">"E, tudo quanto fizerdes, fazei-o de todo o coração, como ao Senhor e não aos homens."</em><br><span data-i="vr">Colossenses 3:23</span></div>
+  <nav class="fl" data-ia="ft_n" aria-label="Mais seções"><a href="#galeria" data-i="n7">Galeria</a><a href="#politica" data-i="n5">Política</a><a href="#lideranca" data-i="n6">Liderança</a><a href="#contato" data-i="n9">Contato</a></nav>
   <div>&copy; 2026 JLA. <span data-i="ft_r">Todos os direitos reservados.</span></div>
 </div></footer>
 
@@ -588,18 +594,18 @@ var P=[
 ];
 var E=[["Indústria","Industry","Industria"],["Segurança e transporte de valores","Security and cash logistics","Seguridad y transporte de valores"],["Bancos","Banking","Banca"],["Energia","Energy","Energía"],["Alimentos e bebidas","Food and beverage","Alimentos y bebidas"],["Varejo e shopping centers","Retail and shopping malls","Comercio minorista y centros comerciales"],["Órgãos públicos e Forças Armadas","Government and Armed Forces","Sector público y Fuerzas Armadas"],["Ensino","Education","Educación"]];
 var T={
-n8:["Videos","Videos"],
+n8:["In the field","En campo"],n9:["Contact","Contacto"],ft_n:["More sections","Más secciones"],
 v_h:["JLA in the field, on video","JLA en campo, en video"],
-v_l:["Real records of the crew at work: work at height, medium-voltage rooms and solar plants. No actors and no stock footage.","Registros reales del equipo en servicio: trabajo en altura, cabina de media tensión y plantas solares. Sin actores y sin banco de imágenes."],
-v_n:["Silent videos, with on-screen captions in Portuguese. Select one to enlarge.","Videos sin sonido, con leyendas en portugués. Seleccione uno para ampliar."],
-v_t1:["Medium voltage","Media tensión"],v_t2:["Engineering","Ingeniería"],v_t3:["Solar energy","Energía solar"],v_t4:["JL Solar","JL Solar"],
-v0t:["Solar plants seen from above","Plantas solares vistas desde arriba"],
+v_l:["The company film and real records of the crew at work: medium voltage, work at height and solar energy. No actors and no stock footage.","La película de la empresa y registros reales del equipo en servicio: media tensión, trabajo en altura y energía solar. Sin actores y sin banco de imágenes."],
+v_n:["The film plays with sound; its on-screen text and the captions of the field records are in Portuguese. Field records are silent. Select one to enlarge.","La película se reproduce con sonido; su texto en pantalla y las leyendas de los registros de campo están en portugués. Los registros de campo no tienen sonido. Seleccione uno para ampliar."],
+v_t0:["Company film","Película institucional"],v_go:["Watch with sound","Ver con sonido"],
+v_t1:["Medium voltage","Media tensión"],v_t2:["Engineering","Ingeniería"],v_t3:["Solar energy","Energía solar"],
+v0t:["Who keeps industry running?","¿Quién mantiene la industria en marcha?"],
 v1t:["Pole and transformer: work at height","Poste y transformador: trabajo en altura"],
-v2t:["Medium-voltage room: terminations and insulation tester","Cabina de media tensión: terminaciones y megóhmetro"],
+v2t:["Medium-voltage room: gloves, cable and insulation tester","Cabina de media tensión: guantes, cable y megóhmetro"],
 v3t:["Field archive: MV, thermography, measurement and motors","Acervo de campo: MT, termografía, medición y motores"],
-v4t:["Plant protection: string box and surge protection","Protección de la planta: string box y DPS"],
-v5t:["Solar plant installed in Manaus","Planta solar instalada en Manaos"],
-v6t:["Panel cleaning: before and after","Lavado de paneles: antes y después"],
+v4t:["Solar plants seen from above","Plantas solares vistas desde arriba"],
+v5t:["Plant protection: string box and surge protection","Protección de la planta: string box y DPS"],
 n7:["Gallery","Galería"],
 g_h:["Field and workshop evidence","Pruebas de campo y taller"],
 g_l:["Real records of work delivered by the JLA team: substations, panels, measurements, motors and field safety. No instrument reading or nameplate data has been altered.","Registros reales de servicios ejecutados por el equipo de JLA: subestaciones, tableros, mediciones, motores y seguridad en campo. Ninguna lectura de instrumento ni dato de placa fue alterado."],
@@ -777,14 +783,14 @@ lb.addEventListener("touchend",function(e){if(tx0===null)return;var dx=e.changed
 [].forEach.call(document.querySelectorAll(".cmp"),function(c){var r=c.querySelector("input");function up(){c.style.setProperty("--p",r.value+"%");}r.addEventListener("input",up);up();});
 window.__gready=1;grender();
 var vts=[].slice.call(document.querySelectorAll("[data-v]")),vcur=0,vlast=null,vred=!!(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches),vhov=!!(window.matchMedia&&matchMedia("(hover:hover)").matches);
-function vgo(v){var p=v.play();if(p&&p.catch)p.catch(function(){});}
+function vgo(v){var p=v.play();if(p&&p.catch)p.catch(function(){if(!v.muted){v.muted=true;var q=v.play();if(q&&q.catch)q.catch(function(){});}});}
 var vv=document.createElement("div");vv.className="lb vv";vv.setAttribute("role","dialog");vv.setAttribute("aria-modal","true");
 vv.innerHTML='<div class="lb-bar"><span class="lb-n" id="vvn"></span><button type="button" id="vvc"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div class="lb-st"><button type="button" class="lb-p" id="vvp"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><figure class="lb-fig"><video id="vvv" playsinline muted controls></video></figure><button type="button" class="lb-x" id="vvx"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div><div class="lb-cap"><p id="vvt"></p></div>';
 document.body.appendChild(vv);
-function vshow(k){vcur=(k+vts.length)%vts.length;var b=vts[vcur],sv=b.querySelector("video"),o=b.querySelector(".ov"),v=$("vvv"),t=gtx();
-  v.poster=sv.getAttribute("poster");v.src=b.querySelector("source").getAttribute("src");vgo(v);
-  $("vvt").innerHTML="<b>"+o.querySelector("b").innerHTML+"</b>"+o.querySelector("span").innerHTML;$("vvn").textContent=(vcur+1)+" / "+vts.length;
-  $("vvc").setAttribute("aria-label",t[4]);$("vvp").setAttribute("aria-label",t[5]);$("vvx").setAttribute("aria-label",t[6]);vv.setAttribute("aria-label",o.querySelector("span").textContent);}
+function vshow(k){vcur=(k+vts.length)%vts.length;var b=vts[vcur],sv=b.querySelector("video"),o=b.querySelector(".ov"),ti=o.querySelector("b").nextElementSibling,v=$("vvv"),t=gtx();
+  v.poster=sv.getAttribute("poster");v.muted=!b.hasAttribute("data-snd");v.src=b.getAttribute("data-full")||b.querySelector("source").getAttribute("src");vgo(v);
+  $("vvt").innerHTML="<b>"+o.querySelector("b").innerHTML+"</b>"+ti.innerHTML;$("vvn").textContent=(vcur+1)+" / "+vts.length;
+  $("vvc").setAttribute("aria-label",t[4]);$("vvp").setAttribute("aria-label",t[5]);$("vvx").setAttribute("aria-label",t[6]);vv.setAttribute("aria-label",ti.textContent);}
 function vopen(k){vlast=document.activeElement;vts.forEach(function(b){b.querySelector("video").pause();});vshow(k);vv.classList.add("on");document.body.style.overflow="hidden";$("vvc").focus();}
 function vclose(){var v=$("vvv");v.pause();v.removeAttribute("src");v.load();vv.classList.remove("on");document.body.style.overflow="";if(vlast)vlast.focus();}
 $("vvv").addEventListener("ended",function(){vshow(vcur+1);});
